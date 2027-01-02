@@ -3,7 +3,7 @@ class Jqrt < Formula
   homepage "https://github.com/liquidaty/jqrt"
   url "https://github.com/liquidaty/jqrt/releases/download/v0.2.0/jqrt-v0.2.0-macos-arm64.tar.gz"
   version "0.2.0"
-  sha256 "970d1e7d3172b6feff0d056db993292cc403e082e79657fb8fd583a204392246"
+  sha256 "6c6b90d7ccc47e1f3cac0d3c21cfe69e8fe8a1bae6ace33c18fa6e8ca97edeac"
   license all_of: ["MIT", "BSD-2-Clause", "BSD-3-Clause", "BSL-1.0", "SunPro", "Unicode-3.0", "dtoa",
                    "ICU"]
 
